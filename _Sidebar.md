@@ -3,7 +3,7 @@
 - [홈](Home)
 
 ## 🧭 지식 구조
-
+> 처음 보는 분은 **오보딩 & 레벨링 → 제품 이해 → 시스템 & 아키텍처** 순서로 읽어주세요.
 - [온보딩 & 레벨링](Onboarding-&-Leveling)
 - [제품 이해](Product-Understanding)
 - [시스템 & 아키텍처](System-&-Architecture)
