@@ -34,7 +34,7 @@
 ---
 
 ## 녹화 관련 이슈
-[[text](url)](https://github.com/kiniofgod-paul/IDIS-Global-Technical-Team/wiki/%EB%85%B9%ED%99%94%EA%B0%80-%EB%88%84%EB%9D%BD%EB%90%98%EA%B1%B0%EB%82%98-%EC%9D%BC%EB%B6%80-%EA%B5%AC%EA%B0%84%EC%9D%B4-%EC%97%86%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+- [Recording Issue]
 - [저장은 되었으나 재생 시 끊기는 경우]
 
 ---
